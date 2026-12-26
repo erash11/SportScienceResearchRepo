@@ -15,7 +15,7 @@ Picked from titles, not from a full-text screen. Eric approves the drafted text 
 | SXDMUNYU | The Importance of Muscular Strength in Athletic Performance | 2016 | 10.1007/s40279-016-0486-0 |
 | 4T7KJ8TM | A Systematic Review of Meta-Analyses Comparing Periodized and Non-periodized Exercise Programs: Why We Should Go Back to Original Research | 2019 | 10.3389/fphys.2019.01023 |
 | B4LU6E7V | Minimal-Dose Resistance Training for Improving Muscle Mass, Strength, and Function: A Narrative Review of Current Evidence and Practical Considerations | 2022 | 10.1007/s40279-021-01605-8 |
-| AXV9CFSD | Interventions to Minimize Jet Lag After Westward and Eastward Flight | 2019 | 10.3389/fphys.2019.00927 |
+| TNJC4B9R | Position-Specific Physical Workload Intensities in American Collegiate Football Training | 2022 | 10.1519/jsc.0000000000004174 |
 | 2CMBRHGX | Playerload™ and accelerometer-based metrics: scientific evaluation and implications for athlete monitoring | 2026 | 10.3389/fspor.2025.1710693 |
 | BKZ6LM58 | Submaximal Fitness Tests in Team Sports: A Theoretical Framework for Evaluating Physiological State | 2022 | 10.1007/s40279-022-01712-0 |
 | LDH8DXVZ | The Application of Repeated-Sprint Training | 2025 | 10.1519/ssc.0000000000000881 |
@@ -49,10 +49,11 @@ Picked from titles, not from a full-text screen. Eric approves the drafted text 
 | Key | Title | Year | DOI |
 |---|---|---|---|
 | 43NEMM9F | Brief Review: Effects of Isometric Strength Training on Strength and Dynamic Performance | 2019 | 10.1055/a-0863-4539 |
-| TNJC4B9R | Position-Specific Physical Workload Intensities in American Collegiate Football Training | 2022 | 10.1519/jsc.0000000000004174 |
 | WU4YME9Z | Introduction to an Advanced Change of Direction Test in Baseball and Softball: The Curvilinear Ability Test | 2023 | 10.1519/ssc.0000000000000799 |
 | MXT6IWVP | A novel hamstring strain injury prevention system: post-match strength testing for secondary prevention in football | 2020 | 10.1136/bjsports-2019-100707 |
 | NGQMIITE | The effects of vision training, neck musculature strength, and reaction time on concussions in an athletic population | 2018 | 10.12965/jer.1836416.208 |
 | G3NZHGCA | The Impact of Circadian Misalignment on Athletic Performance in Professional Football Players | 2013 | 10.5665/sleep.3248 |
 | KRIM9JUT | Skeletal muscle functional and structural adaptations after eccentric overload flywheel resistance training: a systematic review and meta-analysis | 2017 | 10.1016/j.jsams.2017.03.004 |
 | 56SI6CUV | Changes in Countermovement Vertical Jump Force-Time Metrics Across Different Competitive Levels in Women’s Volleyball | 2024 | 10.47206/ijsc.v4i1.294 |
+
+**Changed 2026-12-26:** AXV9CFSD (jet lag, 2019) is out. Its PDF has 1 page and the script needs 2. TNJC4B9R (college football position workload) moved up from the bench, so the bench is now 7.
