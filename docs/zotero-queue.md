@@ -2,7 +2,7 @@
 
 One list for every later batch, so no chat has to search or read titles again. Made from all 699 Zotero journal papers with full details and a readable PDF that were not on the site after batch 4. Claude read all 699 titles. Free checks on all 699: page count, title or DOI in the PDF, and Crossref retractions (697 of 699 found there; 0 retracted).
 
-**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
+**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Skip the 3 keys under "Tried, not published". Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
 
 **Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
 
@@ -47,6 +47,18 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | M6RCXELK | Is it all for naught? What does mathematical coupling mean for acute:chronic workload ratios? | 2019 | 10.1136/bjsports-2017-098925 |
 | LF4RHWIQ | Longitudinal Monitoring of Athletes: Statistical Issues and Best Practices | 2019 | 10.1007/s42978-019-00042-4 |
 | MFL52XBE | Machine Learning Model Development and Evaluation for Non-contact Lower Limb Injury Risk Prediction in Elite Male Rugby Union: A Multi-team, Multi-season Analysis | 2026 | 10.1186/s40798-026-01060-7 |
+
+## Batch 6 (published 2026-12-26, IDs 2151-2172)
+
+22 of 25 published: 5 of the 6 "Take first" papers and 17 of the first 19 Tier 1 papers. They stay in the tables below; the DOI check skips them.
+
+### Tried, not published (3). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| RZ3QK4W3 | Trait courage and attachment to God. One fix from the final check named a wrong field (`athleteDev`, not `synthesis.athleteDev`), so it was not applied. The paper itself is fine. |
+| 9P9AJFVW | Deep learning review. The write-up tags a narrative review as "Systematic Review / Meta-analysis". The text is fine. |
+| JDWQS45G | PROMIS in neurologic outpatients. No athletes, so it fits the "Left out" group. |
 
 ## Take first: faith, identity and virtue in athletes (6)
 
