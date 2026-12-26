@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-B33HJAPA-v3773",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2201",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-B33HJAPA-v3773",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T22:14:02.256235Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.2478/ijcss-2019-0003",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "B33HJAPA",
+      "itemVersion": 3773,
+      "attachmentKey": "7B6GGVMM",
+      "pageCount": 19,
+      "title": "Decision Support System for Mitigating Athletic Injuries",
+      "doi": "10.2478/ijcss-2019-0003",
+      "year": 2019
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/peterson-2019-decision-support-system-for-mitigating-athletic-injuries.md",
+      "paperBriefSha256": "5113984e148832473457a00bc2c7ed05bcbbc2ba9d87dfe7a2a5321d326a8061",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        5,
+        8,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "paper": {
+      "year": 2019,
+      "citation": "Peterson KD, Evans LC. Decision Support System for Mitigating Athletic Injuries. International Journal of Computer Science in Sport. 2019;18(1):45-63.",
+      "doi": "10.2478/ijcss-2019-0003",
+      "abstract": "This methodological study built a dynamic Bayesian network from routine monitoring data for 23 female collegiate student-athletes (28 soft-tissue, non-contact, lower-extremity injuries) during one 2016 season. The dynamic model exceeded the naive baseline accuracy and the static model did not. The model highlighted stress two days prior and several other daily metrics as most influential.",
+      "tldr": "A dynamic Bayesian network built from routine monitoring data slightly outperformed a naive baseline for predicting soft-tissue injuries in 23 female collegiate athletes. The results are from a small, single-season pilot with cross-validation only and no external validation.",
+      "methods": "The authors used daily monitoring data from 23 female student-athletes over one season. They built a dynamic Bayesian network with 7 time steps and compared it with a static network using 3 rounds of 5-fold cross-validation.",
+      "findings": "The dynamic network had mean accuracy 97.56 ± 2.01 and was significantly above the 96.53% baseline (t = 1.98, critical value 1.76). The static network had accuracy 83.87 ± 7.87 and did not reach the baseline. Stress at t-2 had the highest normalized mutual information with injury.",
+      "limitations": "The sample is small and from one season and three teams. The model is oversimplified, the accuracy margin over baseline is small, and the source has a wording conflict about the RPE variable.",
+      "practicalImplications": "Staff could use the approach to explore how daily readiness metrics relate to injury risk. It should not be used to set individual training loads or replace clinical judgment until it has been validated on new data.",
+      "athleteDev": "The study can inform which daily monitoring variables staff might track alongside training load. It cannot establish how to prescribe training loads, because it does not test any intervention.",
+      "rtp": "This study cannot inform return to sport decisions. It models pre-injury monitoring data for collegiate athletes and does not evaluate rehabilitation or readiness to resume play after injury."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

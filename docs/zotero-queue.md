@@ -2,7 +2,7 @@
 
 One list for every later batch, so no chat has to search or read titles again. Made from all 699 Zotero journal papers with full details and a readable PDF that were not on the site after batch 4. Claude read all 699 titles. Free checks on all 699: page count, title or DOI in the PDF, and Crossref retractions (697 of 699 found there; 0 retracted).
 
-**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Skip the 9 keys in the two "Tried, not published" lists (batch 6 and batch 7). Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
+**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Skip every key in the "Tried, not published" lists (one list per batch, from batch 6 on). Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
 
 **Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
 
@@ -74,6 +74,21 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | BDDIFBA2 | Brief check failed: one quote is not on the page it names (page 7). |
 | 7TXYMXFB | One fix from the final check had no source quote, so it was not applied. |
 | T9B3R8MI | One fix from the final check named a wrong field (`brief.design.context`), so it was not applied. |
+
+## Batch 8 (published 2026-12-26, IDs 2191-2209)
+
+19 of 25 published, all from Tier 1 (XMY2IN5P to J2WZC522). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 8, not published (6). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| H5QTLN8W | No PDF: Zotero lists a file, but it is missing (HTTP 404). |
+| JUFF5RVW | The draft failed twice (no synthesis and tags in the reply). |
+| 8D2C6BDU | A short quote was repaired, then the brief check still failed. |
+| YX6UQ294 | Brief check failed: one quote is not on the page it names (page 3). |
+| 6KXX4XMV | Brief check failed: one quote is not on the page it names (page 7). |
+| PQMWUZ8C | Brief check failed: six quotes are not on the pages they name; one fix also did not apply. |
 
 ## Take first: faith, identity and virtue in athletes (6)
 

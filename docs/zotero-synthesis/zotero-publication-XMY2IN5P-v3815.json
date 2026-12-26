@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-XMY2IN5P-v3815",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2191",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-XMY2IN5P-v3815",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T22:14:01.951845Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijspp.2020-0093",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "XMY2IN5P",
+      "itemVersion": 3815,
+      "attachmentKey": "S3G97ZC4",
+      "pageCount": 9,
+      "title": "Relationship Between Wellness Index and Internal Training Load in Soccer: Application of a Machine Learning Model",
+      "doi": "10.1123/ijspp.2020-0093",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/perri-2021-relationship-between-wellness-index-and-internal-training-load-in-soccer-application-of-a.md",
+      "paperBriefSha256": "8840bb4eef8f36407fecfd4d049a58c830eaa54fe15f64b26d7c7834805aec80",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        5
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Perri E, Simonelli C, Rossi A, Trecroci A, Alberti G, Iaia FM. Relationship Between Wellness Index and Internal Training Load in Soccer: Application of a Machine Learning Model. International Journal of Sports Physiology and Performance. 2021;16(5):695-703.",
+      "doi": "10.1123/ijspp.2020-0093",
+      "abstract": "This study of 28 male subelite soccer players over one season found a strong correlation between daily training load and the next-day wellness index score (r = .72, P < .001), where higher scores mean lower wellness. An ordinal regression model (WATS) predicted wellness class up to 7 days ahead better than a random baseline (0.39 vs 0.21 across the 7 models).",
+      "tldr": "Higher training load was strongly correlated with worse next-day wellness in this squad, and a machine learning model using load, current wellness and the training schedule predicted wellness better than a random baseline. It was built and tested on one club and one season, so it needs local validation before routine use.",
+      "methods": "Twenty-eight male subelite players were tracked over the 2017/2018 season, with RPE-based training load and a 5-item Wellness Questionnaire recorded for 3029 sessions. Ordinal regression, logistic regression and random forest models were compared using 3-fold stratified cross-validation, with a random-class baseline.",
+      "findings": "Daily TL and the next-day WI score were strongly correlated (r = .72), with higher scores meaning lower wellness. Across 7 models, WATS scored 0.39 (0.02) vs 0.21 (0.01) for the random baseline. Higher TL was reported after matches and at MD-5 and MD-4, with higher WI scores (lower wellness) on the following days.",
+      "limitations": "The WELQUE was not rigorously validated, external load was not modelled, and the model is team-specific. The sample is one club and one season. The Methods describe both 3-fold and 90/10 splits, and 0.39 is called both accuracy and F1. The Discussion says 89% (baseline 57%) for the +/-1 class, but Table 3 gives 87.51% (baseline 55.68%) exact or off by one.",
+      "practicalImplications": "Coaches and sport scientists could use planned weekly TL alongside wellness data when scheduling sessions before match day. Any such use should be checked against local data before it guides decisions.",
+      "athleteDev": "The study can inform how weekly training load is sequenced before match day to support readiness. It cannot show that a specific load change improves performance.",
+      "rtp": "This study does not address return to sport. It cannot be used to decide readiness after injury or to clear an athlete for play."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}
