@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-4ZCRF7X7-v6008",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2115",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-4ZCRF7X7-v6008",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T16:37:38.687565Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1186/s40798-020-00249-8",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "4ZCRF7X7",
+      "itemVersion": 6008,
+      "attachmentKey": "NSRGNIEX",
+      "pageCount": 13,
+      "title": "The Value of Preseason Screening for Injury Prediction: The Development and Internal Validation of a Multivariable Prognostic Model to Predict Indirect Muscle Injury Risk in Elite Football (Soccer) Players",
+      "doi": "10.1186/s40798-020-00249-8",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/hughes-2020-the-value-of-preseason-screening-for-injury-prediction-the-development-and-internal-valida.md",
+      "paperBriefSha256": "bc68357b2a98edd0728b1df56a0561f10ba08bae5298f727417ce6babe718524",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        5,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Hughes T, Riley RD, Callaghan MJ, Sergeant JC. The Value of Preseason Screening for Injury Prediction: The Development and Internal Validation of a Multivariable Prognostic Model to Predict Indirect Muscle Injury Risk in Elite Football (Soccer) Players. Sports Medicine - Open. 2020;6(1).",
+      "doi": "10.1186/s40798-020-00249-8",
+      "abstract": "Routinely collected preseason PHE and injury data from 134 elite male footballers (317 participant-seasons over five seasons) were used to develop and internally validate a logistic prognostic model for index lower-extremity indirect muscle injury. Age and frequency of previous IMIs were the only retained factors. Discrimination was modest before validation and fell further after bootstrap optimism adjustment, and the authors concluded the model should not be recommended for external validation or practical use.",
+      "tldr": "Preseason screening data gave weak prediction of indirect muscle injury in this elite squad. Only age and previous injury count carried a modest signal, and the model should not guide individual decisions.",
+      "methods": "Retrospective cohort of routinely collected preseason PHE and injury data from Manchester United players over five seasons. Multiple imputation, backward selection, and 200 bootstrap samples were used, following TRIPOD reporting.",
+      "findings": "Before validation, the parsimonious model had a C-index of 0.641 (95% CI 0.580 to 0.703) and Nagelkerke R2 of 0.089. After optimism adjustment, the C-index was 0.589 (95% CI 0.528 to 0.651) and the calibration slope 0.718 (95% CI 0.275 to 1.161). Before adjustment, decision-curve net benefit was marginally above treating all at risk thresholds of 32 to 36% and above both default strategies at 37 to 71%.",
+      "limitations": "Single club, single sex, internal validation only, and one PHE timepoint per season. Participant-seasons were treated as independent, and the outcome merged all lower-extremity IMIs. The authors note the model overfitted and important predictors may have been omitted. The paper conflicts on sample size (abstract 152 players, results 134) and on decision-curve thresholds (the discussion reports no clinical value below 36%, the results report marginally greater net benefit at 32 to 36%).",
+      "practicalImplications": "Preseason PHE should not be used on its own to predict individual muscle injury risk or to target prevention. Its stronger roles are detecting salient pathology and supporting rehabilitation and performance monitoring.",
+      "athleteDev": "Preseason screening data gave weak individual prediction of muscle injury risk in this elite squad, so the model should not drive individual load or prevention decisions. The authors consider screening useful at this time only for detecting salient pathology or for rehabilitation and performance monitoring.",
+      "rtp": "This study cannot inform return-to-sport decisions or time-loss prediction after injury. It only addresses the risk of the first (index) lower-extremity IMI within a season, including in players with previous IMIs. Three participant-seasons where players were injured at PHE were included as at risk, so the population is not limited to players free of injury at the start of the season."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}
