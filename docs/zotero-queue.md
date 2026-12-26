@@ -103,6 +103,18 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | D5828T5M | The draft passed, but its tag says "Systematic Review" and the paper is a narrative review. |
 | IS8M2WGW | The draft passed, but Zotero says 2018 and the paper says 2013. Fix the year in Zotero first. |
 
+## Batch 10 (published 2026-12-26, IDs 2231-2252)
+
+22 of 25 published, all from Tier 1 (BXA5B9CK to TQ46HFNG). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 10, not published (3). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| 32XIHY4Q | Final check failed: a quote is not in the paper. |
+| 452SK8J7 | Final check failed: a quote is not in the paper. |
+| LD2KH4HJ | The draft passed, but the Zotero author list holds school names and an email address. Fix the authors in Zotero first. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
