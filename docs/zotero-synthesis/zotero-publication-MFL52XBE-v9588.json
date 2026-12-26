@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-MFL52XBE-v9588",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2150",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-MFL52XBE-v9588",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T17:30:45.092356Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1186/s40798-026-01060-7",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "MFL52XBE",
+      "itemVersion": 9588,
+      "attachmentKey": "CRA9VDKK",
+      "pageCount": 12,
+      "title": "Machine Learning Model Development and Evaluation for Non-contact Lower Limb Injury Risk Prediction in Elite Male Rugby Union: A Multi-team, Multi-season Analysis",
+      "doi": "10.1186/s40798-026-01060-7",
+      "year": 2026
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/leckey-2026-machine-learning-model-development-and-evaluation-for-non-contact-lower-limb-injury-risk-p.md",
+      "paperBriefSha256": "753092f2082ecbd928f4434ff84cb0e191ce1c3fec7998a6204d763c86ed881f",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2026,
+      "citation": "Leckey C, Van Dyk N, Berndsen J, Doherty C, Lawlor A, Delahunt E. Machine Learning Model Development and Evaluation for Non-contact Lower Limb Injury Risk Prediction in Elite Male Rugby Union: A Multi-team, Multi-season Analysis. Sports Medicine - Open. 2026;12(1):123.",
+      "doi": "10.1186/s40798-026-01060-7",
+      "abstract": "In 129 professional male rugby union players across four Irish provincial teams and the Ireland national team, five machine learning models were trained on GNSS workload, wellness and musculoskeletal screening data to predict non-contact lower limb soft-tissue injuries. CatBoost performed best on the test set (ROC AUC 0.66), but precision was 0.013 and the false-positive rate was high.",
+      "tldr": "Machine learning models using GNSS, wellness and screening data predicted non-contact lower limb injuries poorly in elite rugby. CatBoost reached a test ROC AUC of 0.66, but only 8 of 54 test injuries were predicted and false alarms were far more common than true alerts.",
+      "methods": "A prospective cohort of 129 elite male rugby players over three seasons. Five models were built with nested cross-validation and a temporal train/test split at 1 October 2023. Performance was measured by ROC AUC, AUPRC, precision, recall and F1. SHAP was used for CatBoost feature importance.",
+      "findings": "CatBoost had the highest test ROC AUC (0.66), AUPRC (0.008, prevalence 0.0039) and precision (0.013). It correctly predicted 8 of 54 test injuries and flagged 626 instances, giving 1 correct prediction per 77 false predictions. Injuries clustered at higher predicted risk, but injury severity was not clearly related to predicted risk. Non-modifiable factors such as type of day tomorrow and injury history ranked highest in SHAP.",
+      "limitations": "Performance was poor, with very low precision and 54 test injuries. Calibration and decision-analytic evaluation were not performed. No sample size calculation was done. Repeated injuries per player created within-player correlation, and selection toward players with complete data may bias results. The data cannot be shared publicly.",
+      "practicalImplications": "Current GNSS, wellness and screening inputs did not support reliable injury alerts in this setting. Staff should not use these models for individual injury risk flags or load decisions. Any future model should report calibration and positive predictive value before deployment.",
+      "athleteDev": "This study does not support using these models to direct training prescription. Its SHAP results show associations within a poorly performing model. The maximal speed association should not be read as a training target.",
+      "rtp": "This study cannot inform return to sport decisions. It did not assess return to play or clearance decisions. Repeat injuries were counted as separate outcomes and injury history was a predictor, but the model was not built to judge whether a player is ready to return. Musculoskeletal screening was used only as a predictor of new injury, and the model had poor precision."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Rugby"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Cohort Study"
+    }
+  }
+}

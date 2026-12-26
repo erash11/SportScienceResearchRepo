@@ -2,7 +2,7 @@
 
 One list for every later batch, so no chat has to search or read titles again. Made from all 699 Zotero journal papers with full details and a readable PDF that were not on the site after batch 4. Claude read all 699 titles. Free checks on all 699: page count, title or DOI in the PDF, and Crossref retractions (697 of 699 found there; 0 retracted).
 
-**How to use it:** take the next 25 keys from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Nothing goes on the site before Eric approves that batch.
+**How to use it:** take the next 25 keys from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved batches from tiers 1 to 3 (2026-12-26). The "Eric decides" and "Left out" groups are not covered.
 
 **Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
 
@@ -18,7 +18,7 @@ One list for every later batch, so no chat has to search or read titles again. M
 
 Not in this list, because Zotero needs a repair first: 244 papers with missing details and 155 with no local PDF or text.
 
-## Batch 5
+## Batch 5 (published 2026-12-26, IDs 2126-2150)
 
 | Key | Title | Year | DOI |
 |---|---|---|---|
