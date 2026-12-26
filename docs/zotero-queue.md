@@ -115,6 +115,17 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 452SK8J7 | Final check failed: a quote is not in the paper. |
 | LD2KH4HJ | The draft passed, but the Zotero author list holds school names and an email address. Fix the authors in Zotero first. |
 
+## Batch 11 (published 2026-12-26, IDs 2253-2275)
+
+23 of 25 published, all from Tier 1 (545ZZCLM to Q42UP9HQ). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 11, not published (2). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| RPYIMFQF | Wrong PDF in Zotero: the file is a different paper, about soccer players. Attach the right PDF first. |
+| CMWGAFZM | Final check failed: a quote is not in the paper. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
