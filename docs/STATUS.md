@@ -11,7 +11,7 @@ Read this first. Update it before ending every session.
 
 | What | Where |
 |---|---|
-| Drive outputs | `~/Library/CloudStorage/GoogleDrive-eric.rash11@gmail.com/My Drive/00_Primary_Storage_Drive/01_PROJECTS/_STALLED/2023-09-12_SportScienceResearchRepo` (Windows: `G:\My Drive\00_Primary_Storage_Drive\01_PROJECTS\_STALLED\2023-09-12_SportScienceResearchRepo`) |
+| Drive outputs | `~/Library/CloudStorage/GoogleDrive-<account>/My Drive/00_Primary_Storage_Drive/01_PROJECTS/_STALLED/2023-09-12_SportScienceResearchRepo` (Windows: `G:\My Drive\00_Primary_Storage_Drive\01_PROJECTS\_STALLED\2023-09-12_SportScienceResearchRepo`) |
 
 ## Current state
 - 2026-12-26 (Mac): **DONE: batch 10 is published as IDs 2231-2252 (22 of 25 papers; 2,220 on the site)** under Eric's pre-approval; Claude read all the write-ups. `audit:manifest` and `audit` passed. Not published: 32XIHY4Q, 452SK8J7, LD2KH4HJ (bad author list in Zotero); reasons in `docs/zotero-queue.md`. Review page: https://claude.ai/artifact/J7XogFCNw1vM7HD49rK6ab (private). NEXT: batch 11, the next 25 Tier 1 keys in the queue. Next unused ID: **2253**.
