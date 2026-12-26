@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-TWPB7BIT-v3792",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2183",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-TWPB7BIT-v3792",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T21:04:24.928349Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3389/fspor.2022.795897",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "TWPB7BIT",
+      "itemVersion": 3792,
+      "attachmentKey": "WTPFRD7I",
+      "pageCount": 10,
+      "title": "Simplifying External Load Data in NCAA Division-I Men's Basketball Competitions: A Principal Component Analysis",
+      "doi": "10.3389/fspor.2022.795897",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/stone-2022-simplifying-external-load-data-in-ncaa-division-i-men-s-basketball-competitions-a-principa.md",
+      "paperBriefSha256": "88a6079ef31e189f18fdc4c3dbd1df4523d598534ff37c5d1c019f7e9e7a2e91",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        5,
+        8,
+        9
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Stone JD, Merrigan JJ, Ramadan J, Brown RS, Cheng GT, Hornsby WG, et al. Simplifying External Load Data in NCAA Division-I Men's Basketball Competitions: A Principal Component Analysis. Frontiers in Sports and Active Living. 2022;4:795897.",
+      "doi": "10.3389/fspor.2022.795897",
+      "abstract": "In 10 NCAA Division-I men's basketball players over 27 competitions, PCA was run on six primary external load variables selected from the 109 the system exports, yielding two factors that explained 81.30% of variance in the results. A multinomial model predicted position, with forwards most often misclassified and maxSPD, totDEC, totJUMP and totMECH contributing significantly. In ANOVA, maxSPD, totDEC and totJUMP differed by position, but totMECH did not.",
+      "tldr": "Reducing many IMU variables to a few competition metrics (decelerations, maximal speed, jump load) helped separate positional demands in one collegiate team. The sample is small and from a single season, so results are best used as a starting framework.",
+      "methods": "Retrospective analysis of IMU data from 10 players across 27 games in one season. PCA on correlations with VariMax rotation was followed by multinomial logistic regression for position, ANOVA and Tukey HSD post-hoc tests.",
+      "findings": "The first two components explained 81.30% of variance in the results. Guards had the highest maximal speed, and Forwards and Guards performed more decelerations than Centers. Centers had higher jump load than Guards. Correct position assignment was 82.8% for Centers, 70.7% for Guards and 54.7% for Forwards (AUC 0.93, 0.88 and 0.80).",
+      "limitations": "Only 10 athletes from one team and one season, with small position groups (the Methods list 4, 3 and 4 players, which sums to 11). No internal load data, and opponent, venue and role were not included. totMECH did not differ significantly by position in ANOVA, despite being named as sensitive. The paper conflicts with itself: variance is 81.42% in the abstract but 81.30% in the results, avgSPD and totACC loadings are 0.90 and 0.85 in the abstract but 0.91 and 0.86 in the results, observations are 229 in the abstract and 221 in the Methods, Table 3 lists 85 Guards versus 82 elsewhere, and speed units are mph in the Methods but m/s in Table 3.",
+      "practicalImplications": "Coaches may track a small set of competition metrics by position rather than hundreds of variables. Position-based load comparisons should be interpreted cautiously and checked against each program's data.",
+      "athleteDev": "Position-specific competition demands (decelerations, maximal speed, jump load) can inform which qualities to emphasize in training for each role. The paper does not establish training effects.",
+      "rtp": "This study cannot inform return to sport decisions because it does not examine injured athletes, recovery status or return criteria."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Cross-sectional Study"
+    }
+  }
+}

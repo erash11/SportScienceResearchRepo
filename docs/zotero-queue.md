@@ -2,18 +2,18 @@
 
 One list for every later batch, so no chat has to search or read titles again. Made from all 699 Zotero journal papers with full details and a readable PDF that were not on the site after batch 4. Claude read all 699 titles. Free checks on all 699: page count, title or DOI in the PDF, and Crossref retractions (697 of 699 found there; 0 retracted).
 
-**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Skip the 3 keys under "Tried, not published". Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
+**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Skip the 9 keys in the two "Tried, not published" lists (batch 6 and batch 7). Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
 
 **Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
 
 | Group | Papers |
 |---|---|
 | Batch 5 | 25 |
-| Tier 1: reviews, trials, college sport, injury, sleep, load, women's sport (2010 or later) | 170 |
-| Tier 2: other papers from 2010 or later | 338 |
-| Tier 3: before 2010 | 116 |
+| Tier 1: reviews, trials, college sport, injury, sleep, load, women's sport (2010 or later) | 169 |
+| Tier 2: other papers from 2010 or later | 336 |
+| Tier 3: before 2010 | 115 |
 | Take first: faith, identity and virtue in athletes (Eric said yes) | 6 |
-| Left out | 44 |
+| Left out | 48 |
 | **Total** | **699** |
 
 Not in this list, because Zotero needs a repair first: 244 papers with missing details and 155 with no local PDF or text.
@@ -60,6 +60,21 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 9P9AJFVW | Deep learning review. The write-up tags a narrative review as "Systematic Review / Meta-analysis". The text is fine. |
 | JDWQS45G | PROMIS in neurologic outpatients. No athletes, so it fits the "Left out" group. |
 
+## Batch 7 (published 2026-12-26, IDs 2173-2190)
+
+18 of 25 published, all from Tier 1 (E3D9IG4Z to 26VJVM5D). They stay in the tables below; the DOI check skips them. YLEDJJ9P moved to "Left out".
+
+### Tried in batch 7, not published (6). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| E44MJCJF | Wrong PDF in Zotero: the file is an open letter about PlayerLoad (Kirk and McLaren, 2026), not the high school basketball study. After a new PDF is attached, move its folder in `ZoteroInjestion/staging/evidence_candidates/` to the Trash before a rerun, or the old calls are reused. |
+| VAN6E6LF | Nutrition in rehab. The review calls 25-30 kcal/kg a "high" energy intake. That is low for an athlete, so the advice could cause underfeeding. |
+| FZJCU9XJ | Brief check failed: one quote is not on the page it names (page 6). |
+| BDDIFBA2 | Brief check failed: one quote is not on the page it names (page 7). |
+| 7TXYMXFB | One fix from the final check had no source quote, so it was not applied. |
+| T9B3R8MI | One fix from the final check named a wrong field (`brief.design.context`), so it was not applied. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
@@ -73,7 +88,7 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | RZ3QK4W3 | Trait Courage, Attachment to God, and Mental Well-Being Among U.S. Collegiate Athletes | 2024 | 10.1007/s10943-024-02054-z |
 | YXW3AMNY | Transcendent motivations and virtue development in adolescent marathon runners | 2020 | 10.1111/jopy.12481 |
 
-## Tier 1 (170)
+## Tier 1 (169)
 
 | Key | Title | Year | DOI |
 |---|---|---|---|
@@ -120,7 +135,6 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | 3CZPP84W | Heart Rate Variability Relates with Competition Performance in Professional Soccer Players | 2021 | 10.3390/hearts2010004 |
 | CV4CBRMR | Injury pattern according to player position in Japanese youth handball: A cross-sectional study among 2377 players | 2021 | 10.1016/j.ptsp.2021.03.016 |
 | 26VJVM5D | Match Day-1 Reactive Strength Index and In-Game Peak Speed in Collegiate Division I Basketball | 2021 | 10.3390/ijerph18063259 |
-| YLEDJJ9P | Prediction of Volleyball Competition Using Machine Learning and Edge Intelligence | 2021 | 10.1155/2021/5595833 |
 | XMY2IN5P | Relationship Between Wellness Index and Internal Training Load in Soccer: Application of a Machine Learning Model | 2021 | 10.1123/ijspp.2020-0093 |
 | 8D2C6BDU | Relationships Between Different Internal and External Training Load Variables and Elite International Women’s Basketball Performance | 2021 | 10.1123/ijspp.2020-0495 |
 | C3I57L7R | The uptake of the Nordic hamstring exercise programme as an injury prevention strategy in professional cricket in the United Kingdom and barriers to implementation | 2021 | 10.1016/j.ptsp.2021.03.013 |
@@ -248,7 +262,7 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | DD5I82TW | Gender-Based Analysis of Hamstring and Quadriceps Muscle Activation During Jump Landings and Cutting | 2010 | 10.1519/jsc.0b013e3181c509f4 |
 | Z4C7HQD5 | The National Football League (NFL) Combine: Does Normalized Data Better Predict Performance in the NFL Draft? | 2010 | 10.1519/jsc.0b013e3181f927cc |
 
-## Tier 2 (338)
+## Tier 2 (336)
 
 | Key | Title | Year | DOI |
 |---|---|---|---|
@@ -373,7 +387,6 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | 4ZD6C8UJ | Is stiffness related to athletic groin pain? | 2018 | 10.1111/sms.13069 |
 | QCGV9VSS | Kinetic demands of sprinting shift across the acceleration phase: Novel analysis of entire force waveforms | 2018 | 10.1111/sms.13093 |
 | 7JMTZ9AI | On the Importance of “Front-Side Mechanics” in Athletics Sprinting | 2018 | 10.1123/ijspp.2016-0812 |
-| BQMLVSN6 | Putting the ‘i’ Back in Team | 2018 | 10.1123/ijspp.2018-0154 |
 | 62AYHK5I | Recurrent Neural Network to Forecast Sprint Performance | 2018 | 10.1080/08839514.2018.1505214 |
 | DKJ8MS6A | Relationships Between Model Estimates and Actual Match-Performance Indices in Professional Australian Footballers During an In-Season Macrocycle | 2018 | 10.1123/ijspp.2017-0026 |
 | Y83CIUCH | Repeated stimulation, inter-stimulus interval and inter-electrode distance alters muscle contractile properties as measured by Tensiomyography | 2018 | 10.1371/journal.pone.0191965 |
@@ -557,7 +570,6 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | SJYSX939 | Flexible Cognitive Strategies during Motor Learning | 2011 | 10.1371/journal.pcbi.1001096 |
 | JMVRU392 | Influence of Previous Experience on Resistance Training on Reliability of One-Repetition Maximum Test | 2011 | 10.1519/jsc.0b013e3181d67c4b |
 | BDRUF7SA | Intersession Reliability of Three Devices Used to Measure Countermovement Vertical Jump Height | 2011 | 10.1097/01.jsc.0000395687.75798.4b |
-| WEBAF4MB | Master resilience training in the U.S. Army. | 2011 | 10.1037/a0021897 |
 | FPGFQLVX | Measuring Athlete Imagery Ability: The Sport Imagery Ability Questionnaire | 2011 | 10.1123/jsep.33.3.416 |
 | K3KMVE43 | Medial and Lateral Gastrocnemius Activation Differences During Heel-Raise Exercise with Three Different Foot Positions | 2011 | 10.1519/jsc.0b013e3181cc22b8 |
 | NW99SGEU | Minimal Effect of Acute Caffeine Ingestion on Intense Resistance Training Performance | 2011 | 10.1519/jsc.0b013e3181ddf6db |
@@ -591,7 +603,7 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | F6DNWRTR | The Use of Imagery to Manipulate Challenge and Threat Appraisal States in Athletes | 2010 | 10.1123/jsep.32.3.339 |
 | VASKLUM8 | The longitudinal effects of resisted sprint training using weighted sleds vs. weighted vests | 2010 | 10.1519/jsc.0b013e3181b62c0a |
 
-## Tier 3 (116)
+## Tier 3 (115)
 
 | Key | Title | Year | DOI |
 |---|---|---|---|
@@ -621,7 +633,6 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | 2JJJCM4T | Effect of caffeine on the neuromuscular system — potential as an ergogenic aid | 2008 | 10.1139/h08-121 |
 | X6T8597M | Effect of the Degree of Hill Slope on Acute Downhill Running Velocity and Acceleration | 2008 | 10.1519/jsc.0b013e31816a4149 |
 | X3WHSG8R | Effects of Three Types of Resisted Sprint Training Devices on the Kinematics of Sprinting at Maximum Velocity | 2008 | 10.1519/jsc.0b013e31816611ea |
-| BBN638W3 | Exercise and cardiovascular risk reduction: Time to update the rationale for exercise? | 2008 | 10.1152/japplphysiol.01028.2007 |
 | 4N428H52 | International Society of Sports Nutrition position stand: Nutrient timing | 2008 | 10.1186/1550-2783-5-17 |
 | MIF5AQAW | Jaw Clenching Results in Concurrent Activation Potentiation During the Countermovement Jump | 2008 | 10.1519/jsc.0b013e3181875117 |
 | 8TNPPDG8 | Lower-Limb Mechanics during the Support Phase of Maximum-Velocity Sprint Running | 2008 | 10.1249/mss.0b013e318162d162 |
@@ -712,7 +723,7 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | P637IBUH | Specificity of Speed of Exercise | 1970 | 10.1093/ptj/50.12.1692 |
 | AST38X2R | FRICTIONAL AND KINETIC FACTORS IN THE WORK OF SPRINT RUNNING | 1930 | 10.1152/ajplegacy.1930.92.3.583 |
 
-## Left out (44)
+## Left out (48)
 
 ### Not about sport or athlete health
 
@@ -777,3 +788,12 @@ Eric said yes in chat, 2026-12-26. Same checks as every other paper.
 | AXV9CFSD | Interventions to Minimize Jet Lag After Westward and Eastward Flight | 2019 | 10.3389/fphys.2019.00927 |
 | EJEC3HDU | Relationships among countermovement vertical jump performance metrics, strategy variables, and inter-limb asymmetry in females | 2021 | 10.1080/14763141.2021.1908412 |
 | 4942XFDW | A influência da profundidade de agachamento no desempenho e em parâmetros biomecânicos do salto com contra movimento | 2014 | 10.5007/1980-0037.2014v16n6p658 |
+
+### Moved here on 2026-12-26 (4)
+
+| Key | Title | Year | DOI | Why |
+|---|---|---|---|---|
+| YLEDJJ9P | Prediction of Volleyball Competition Using Machine Learning and Edge Intelligence | 2021 | 10.1155/2021/5595833 | Low-trust journal; volleyball paper that uses basketball data and tests nothing |
+| BQMLVSN6 | Putting the ‘i’ Back in Team | 2018 | 10.1123/ijspp.2018-0154 | Opinion piece, no results |
+| WEBAF4MB | Master resilience training in the U.S. Army. | 2011 | 10.1037/a0021897 | US Army resilience program, low fit |
+| BBN638W3 | Exercise and cardiovascular risk reduction: Time to update the rationale for exercise? | 2008 | 10.1152/japplphysiol.01028.2007 | General heart-risk paper, not athletes |
