@@ -4,6 +4,8 @@ One list for every later batch, so no chat has to search or read titles again. M
 
 **How to use it:** take the next 25 keys from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Nothing goes on the site before Eric approves that batch.
 
+**Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
+
 | Group | Papers |
 |---|---|
 | Batch 5 | 25 |
