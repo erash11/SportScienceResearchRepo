@@ -2,7 +2,7 @@
 
 One list for every later batch, so no chat has to search or read titles again. Made from all 699 Zotero journal papers with full details and a readable PDF that were not on the site after batch 4. Claude read all 699 titles. Free checks on all 699: page count, title or DOI in the PDF, and Crossref retractions (697 of 699 found there; 0 retracted).
 
-**How to use it:** take the next 25 keys from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved batches from tiers 1 to 3 (2026-12-26). The "Eric decides" and "Left out" groups are not covered.
+**How to use it:** take the next 25 keys: first the 6 "Take first" papers, then from the top of the first tier that still has unused papers. Skip a key whose DOI is already in `papers.json`. Then follow `../ZoteroInjestion/docs/ADD-PAPERS.md`. Eric pre-approved the "Take first" group and tiers 1 to 3 (2026-12-26). The "Left out" group is not covered.
 
 **Do not run U9F8ISVN or SJ6TMNRK in a normal batch.** Each has a long, reviewed brief in the vault that the script would replace. Ask Eric first.
 
@@ -12,7 +12,7 @@ One list for every later batch, so no chat has to search or read titles again. M
 | Tier 1: reviews, trials, college sport, injury, sleep, load, women's sport (2010 or later) | 170 |
 | Tier 2: other papers from 2010 or later | 338 |
 | Tier 3: before 2010 | 116 |
-| Eric decides: faith, identity and virtue in athletes | 6 |
+| Take first: faith, identity and virtue in athletes (Eric said yes) | 6 |
 | Left out | 44 |
 | **Total** | **699** |
 
@@ -47,6 +47,19 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | M6RCXELK | Is it all for naught? What does mathematical coupling mean for acute:chronic workload ratios? | 2019 | 10.1136/bjsports-2017-098925 |
 | LF4RHWIQ | Longitudinal Monitoring of Athletes: Statistical Issues and Best Practices | 2019 | 10.1007/s42978-019-00042-4 |
 | MFL52XBE | Machine Learning Model Development and Evaluation for Non-contact Lower Limb Injury Risk Prediction in Elite Male Rugby Union: A Multi-team, Multi-season Analysis | 2026 | 10.1186/s40798-026-01060-7 |
+
+## Take first: faith, identity and virtue in athletes (6)
+
+Eric said yes in chat, 2026-12-26. Same checks as every other paper.
+
+| Key | Title | Year | DOI |
+|---|---|---|---|
+| 7F8JVKHF | Charitable Sporting Events as a Context for Building Adolescent Generosity: Examining the Role of Religiousness and Spirituality | 2016 | 10.3390/rel7030035 |
+| JB9PZXXN | Dual pathways from religiousness to the virtue of patience versus anxiety among elite athletes | 2020 | 10.1037/rel0000289 |
+| M9WP6GVL | Humanitarian Athletic Participation and Identity Work | 2021 | 10.3389/fspor.2021.669547 |
+| PFASQBH7 | Student-Athletes’ Religious Beliefs, Religious Behaviors, and Religious Identity at a Christian University | 2022 | 10.1080/2194587x.2022.2123827 |
+| RZ3QK4W3 | Trait Courage, Attachment to God, and Mental Well-Being Among U.S. Collegiate Athletes | 2024 | 10.1007/s10943-024-02054-z |
+| YXW3AMNY | Transcendent motivations and virtue development in adolescent marathon runners | 2020 | 10.1111/jopy.12481 |
 
 ## Tier 1 (170)
 
@@ -686,17 +699,6 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 5H8SWTXG | Prestretch potentiation of human skeletal muscle during ballistic movement | 1981 | 10.1111/j.1748-1716.1981.tb06716.x |
 | P637IBUH | Specificity of Speed of Exercise | 1970 | 10.1093/ptj/50.12.1692 |
 | AST38X2R | FRICTIONAL AND KINETIC FACTORS IN THE WORK OF SPRINT RUNNING | 1930 | 10.1152/ajplegacy.1930.92.3.583 |
-
-## Eric decides (6)
-
-| Key | Title | Year | DOI |
-|---|---|---|---|
-| 7F8JVKHF | Charitable Sporting Events as a Context for Building Adolescent Generosity: Examining the Role of Religiousness and Spirituality | 2016 | 10.3390/rel7030035 |
-| JB9PZXXN | Dual pathways from religiousness to the virtue of patience versus anxiety among elite athletes | 2020 | 10.1037/rel0000289 |
-| M9WP6GVL | Humanitarian Athletic Participation and Identity Work | 2021 | 10.3389/fspor.2021.669547 |
-| PFASQBH7 | Student-Athletes’ Religious Beliefs, Religious Behaviors, and Religious Identity at a Christian University | 2022 | 10.1080/2194587x.2022.2123827 |
-| RZ3QK4W3 | Trait Courage, Attachment to God, and Mental Well-Being Among U.S. Collegiate Athletes | 2024 | 10.1007/s10943-024-02054-z |
-| YXW3AMNY | Transcendent motivations and virtue development in adolescent marathon runners | 2020 | 10.1111/jopy.12481 |
 
 ## Left out (44)
 
