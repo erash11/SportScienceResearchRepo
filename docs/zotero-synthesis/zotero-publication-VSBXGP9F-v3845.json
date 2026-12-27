@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-VSBXGP9F-v3845",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2335",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-VSBXGP9F-v3845",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T00:43:21.307048Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1007/s12283-022-00372-7",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "VSBXGP9F",
+      "itemVersion": 3845,
+      "attachmentKey": "GPY6FNXQ",
+      "pageCount": 6,
+      "title": "Validation of a LiDAR-based player tracking system during football-specific tasks",
+      "doi": "10.1007/s12283-022-00372-7",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bampouras-2022-validation-of-a-lidar-based-player-tracking-system-during-football-specific-tasks.md",
+      "paperBriefSha256": "5bc2a8c572c7e2ca79c62f33e8fb403f9879c59323626d396e64623c9d04f8f5",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        5
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Bampouras T, Thomas N. Validation of a LiDAR-based player tracking system during football-specific tasks. Sports Engineering. 2022;25.",
+      "doi": "10.1007/s12283-022-00372-7",
+      "abstract": "This technical note validated a LiDAR-based player tracking system (Sportlight) against a 64-camera 3D motion capture system. Two male professional football players completed nine trials each of six sport-specific movements. Velocity and acceleration RMSE and time within KPI bands were compared between systems.",
+      "tldr": "In two players, LiDAR velocity and acceleration agreed closely with motion capture during football-specific drills, and most KPI band differences were trivial. Only two players were tested one at a time, so the findings are preliminary.",
+      "methods": "Two players completed nine repetitions of a six-movement course in an indoor facility. LiDAR data were up-sampled to 100 Hz and aligned with motion capture data at 100 Hz before comparison. RMSE was calculated for velocity and acceleration, and t tests with Cohen's d were applied to KPI bands, treating each trial as a sample (up to 18 per system; 17 for very fast and 12 for sprint).",
+      "findings": "Velocity RMSE ranged from 0.08 to 0.12 m/s and acceleration RMSE from 0.36 to 0.60 m/s2 across movements. Most KPI band differences were trivial. Sprint and high deceleration showed small differences, with high deceleration lower on LiDAR (4.54 s vs 4.95 s, p<0.001).",
+      "limitations": "Only two players were tested, and the trials were treated as independent samples, which is not statistically sound. The abstract's RMSE ranges differ from the results. The system was tested with one player at a time.",
+      "practicalImplications": "Staff using LiDAR for individual drill monitoring can consider the reported agreement with motion capture. Its accuracy in multi-player games, and its ability to separate players, still needs testing.",
+      "athleteDev": "For individual drill monitoring of velocity and acceleration, this study supports LiDAR as a candidate tool that agreed closely with motion capture in two players. It does not show how the system performs in multi-player training or matches.",
+      "rtp": "This study cannot inform return to sport decisions. It included only uninjured players and did not measure rehabilitation or readiness to return."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

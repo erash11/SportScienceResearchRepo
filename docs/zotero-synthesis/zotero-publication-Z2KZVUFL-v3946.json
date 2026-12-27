@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-Z2KZVUFL-v3946",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2325",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-Z2KZVUFL-v3946",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T00:43:21.127128Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1080/17461391.2021.2002420",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "Z2KZVUFL",
+      "itemVersion": 3946,
+      "attachmentKey": "N4GMS94C",
+      "pageCount": 10,
+      "title": "Factors influencing the jump momentum – sprint momentum correlation: a data simulation",
+      "doi": "10.1080/17461391.2021.2002420",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/mcerlain-naylor-2022-factors-influencing-the-jump-momentum-sprint-momentum-correlation-a-data-simulation.md",
+      "paperBriefSha256": "492036aad01692bada41b9f77d6a8192b2eb01ccd4415a6474dd2c316848243a",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "McErlain-Naylor SA, Beato M. Factors influencing the jump momentum – sprint momentum correlation: a data simulation. European Journal of Sport Science. 2022;22(12):1847-1855.",
+      "doi": "10.1080/17461391.2021.2002420",
+      "abstract": "The authors used a data simulation based on previously reported body mass, jump height and sprint velocity values to test when countermovement jump take-off momentum predicts sprint momentum. Across 1000 simulated data sets per condition (n = 25), jump momentum was not a better predictor of sprint momentum than body mass alone in any condition tested. Correlations between momenta were largely driven by body mass, and between-individual relationships should not be used for within-individual inferences.",
+      "tldr": "Jump take-off momentum did not out-predict body mass for sprint momentum in any simulated condition, so its use as a sprint predictor is not supported. Body mass alone may be the better estimate.",
+      "methods": "The authors used the faux R package to simulate 25 individuals per data set, with means, SDs and correlations taken from Jalilvand et al. (2019). They ran 1000 simulations per condition, varied the jump height to sprint velocity correlation and the SDs of body mass and jump height, and compared correlations with Williams' t.",
+      "findings": "Jump momentum was not most frequently a significantly better predictor of sprint momentum than body mass in any condition tested, and it was significantly better in 1.4% or fewer simulations. In the initial simulations, body mass correlated more strongly with sprint momentum (r = 0.97) than jump momentum did (r = 0.88). The correlation between jump and sprint momentum depended largely on body mass, rising with more variation in body mass and/or less variation in jump height.",
+      "limitations": "All results are simulated and depend on the input parameters, which came from a sample of 16 high-school American footballers. The simulations contain no real athletes, do not test within-individual change, and the authors note that perturbing one SD independently of correlations has limits.",
+      "practicalImplications": "Practitioners who want to estimate sprint momentum should measure it directly where possible. If an estimate is needed, body mass may be the better predictor, and jump momentum should not be justified by its predictive value for sprint momentum alone.",
+      "athleteDev": "Jump momentum is unlikely to add predictive value over body mass when estimating sprint momentum in a squad. Staff should not use it as a stand-in for sprint momentum or as a monitoring target for individual sprint change, because the paper does not show how longitudinal changes in jump momentum relate to sprint momentum within athletes.",
+      "rtp": "This study cannot inform return to sport decisions. It is a simulation with no injured or rehabilitating athletes and no within-individual tracking, so it cannot support using jump momentum to judge recovery or readiness."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "American Football",
+        "Rugby"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Youth / Adolescent"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

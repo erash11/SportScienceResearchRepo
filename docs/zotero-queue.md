@@ -153,6 +153,20 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | A4Q7YFBP | Brief failed: the quotes are not on the pages it names. |
 | DD3L5HHF | The write-up failed the format check (source of a limit is missing). |
 
+## Batch 14 (published 2026-12-26, IDs 2317-2336)
+
+20 of 25 published, all from Tier 2 (X3CI23F9 to FBX4ERQW). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 14, not published (5). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| X3CI23F9 | Brief failed: a quote is not on the page it names (also after one repair). |
+| 3TZQB56S | The write-up failed the format check (source of a limit). |
+| NKVXH9QE | The write-up failed the format check (source of a limit). |
+| BYPYP5RZ | Brief failed: the quotes are not on the pages it names. |
+| FBX4ERQW | The write-up failed the format check (source of a limit). |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
