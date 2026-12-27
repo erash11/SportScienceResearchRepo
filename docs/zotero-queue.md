@@ -222,6 +222,20 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 348LTAZY | The final check failed: one quote is not in the paper. |
 | 789DNGWD | Brief failed: many quotes are not on the pages it names. |
 
+## Batch 19 (published 2026-12-26, IDs 2418-2437)
+
+20 of 25 published, all from Tier 2 (WENT2642 to 2X5WEWVV). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 19, not published (5). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| 2X5WEWVV | Wrong PDF in Zotero: the file is a different paper. Not drafted. |
+| 49VX75DH | Brief failed: two quotes are not on the page it names. |
+| SG5IBAQ2 | Brief and final check failed: quotes are not on the pages it names or not in the paper. |
+| 77PGYIUM | Brief and final check failed: a quote is not on the page it names, and others are too short to check. |
+| 5FHSEMAR | The write-up says the abstract in the PDF could not be read. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
