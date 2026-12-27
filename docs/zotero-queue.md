@@ -83,7 +83,7 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 
 | Key | Why |
 |---|---|
-| H5QTLN8W | No PDF: Zotero lists a file, but it is missing (HTTP 404). |
+| H5QTLN8W | Zotero listed a file that is missing. Right PDF added 2026-12-27 (attachment 2THIAHMI); can be retried. |
 | JUFF5RVW | The draft failed twice (no synthesis and tags in the reply). |
 | 8D2C6BDU | A short quote was repaired, then the brief check still failed. |
 | YX6UQ294 | Brief check failed: one quote is not on the page it names (page 3). |
@@ -123,7 +123,7 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 
 | Key | Why |
 |---|---|
-| RPYIMFQF | Wrong PDF in Zotero: the file is a different paper, about soccer players. Attach the right PDF first. |
+| RPYIMFQF | Wrong PDF in Zotero: the script picks a paper about soccer players. The other 2 files are the first author's thesis, not the journal paper. Needs the journal PDF. |
 | CMWGAFZM | Final check failed: a quote is not in the paper. |
 
 ## Batch 12 (published 2026-12-26, IDs 2276-2295)
@@ -230,7 +230,7 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 
 | Key | Why |
 |---|---|
-| 2X5WEWVV | Wrong PDF in Zotero: the file is a different paper. Not drafted. |
+| 2X5WEWVV | Zotero had the wrong PDF. Right PDF added 2026-12-27 (attachment ZKKMI8JM); can be retried. |
 | 49VX75DH | Brief failed: two quotes are not on the page it names. |
 | SG5IBAQ2 | Brief and final check failed: quotes are not on the pages it names or not in the paper. |
 | 77PGYIUM | Brief and final check failed: a quote is not on the page it names, and others are too short to check. |
