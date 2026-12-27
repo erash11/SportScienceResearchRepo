@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-EKQILVTF-v8674",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2296",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-EKQILVTF-v8674",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T00:25:56.784038Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/jsc.0000000000005341",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "EKQILVTF",
+      "itemVersion": 8674,
+      "attachmentKey": "BXU8FWN7",
+      "pageCount": 9,
+      "title": "Getting the Most From Your Data: Using Statistical Process Controls for Data Quality Assurance in Sport Science Data",
+      "doi": "10.1519/JSC.0000000000005341",
+      "year": 2026
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/west-2026-getting-the-most-from-your-data-using-statistical-process-controls-for-data-quality-assura.md",
+      "paperBriefSha256": "74c1c492c7c586e75dda7766d64354adc7894ac0d71aeae10d1ae7ce59bc393d",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2026,
+      "citation": "West S, Ward P, Plisky P, Beiting J, Martin C, Losciale JM, et al. Getting the Most From Your Data: Using Statistical Process Controls for Data Quality Assurance in Sport Science Data. The Journal of Strength & Conditioning Research. 2026;40(2):e202.",
+      "doi": "10.1519/jsc.0000000000005341",
+      "abstract": "This methodological tutorial shows how statistical process control (SPC) run charts with control limits can monitor sport testing, training load and injury surveillance data. The examples use simulated data and provide R code for practitioners to adapt.",
+      "tldr": "SPC run charts with preseason control limits can flag sustained changes in testing and monitoring data for quality review. The examples are simulated, so the method has not been tested on real athlete data here.",
+      "methods": "The authors built simulated seasonal data for shoulder strength, countermovement jump height, training load and injury counts. They set control limits from calibration data and applied the 8 SPC rules to flag out-of-control patterns.",
+      "findings": "In the simulations, shoulder strength showed a systematic upward trend early in the season, countermovement jump height dropped late in the season, and injury counts rose early and late in the season. Rate of perceived exertion shifted upward in a second training phase compared with the first. The authors suggested a review or training response for these patterns.",
+      "limitations": "All examples are simulated and not validated on real cohorts. The injury example mixes volleyball and basketball contexts, and the causes given for the patterns are illustrative.",
+      "practicalImplications": "Coaches and practitioners can use calibration-based control charts as a first screen for testing quality and sustained trends. A flagged pattern should prompt a check of protocol, tester consistency and athlete motivation before changing training.",
+      "athleteDev": "The method can help performance staff flag changes in jump height, strength or training load that warrant investigation, including possible testing or process problems. It can support decisions about testing protocol and training load, but the paper does not measure performance outcomes.",
+      "rtp": "This study cannot inform return to sport decisions. It does not evaluate rehabilitation, return criteria or clinical readiness, and its injury examples are simulated."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

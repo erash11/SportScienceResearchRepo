@@ -140,6 +140,19 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | UUC8E5WJ | Brief failed: a quote is not on the page it names. |
 | DD5I82TW | The write-up failed the format check (source of a limit is missing). |
 
+## Batch 13 (published 2026-12-26, IDs 2296-2316)
+
+21 of 25 published, all from Tier 2 (EKQILVTF to DD3L5HHF). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 13, not published (4). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| 27X8CTMC | The year does not match: Zotero says 2024, Crossref has only 2022 (online). Confirm the year first. |
+| 7988XXXA | The draft passed, but Zotero has no authors for it. Add the authors in Zotero first. |
+| A4Q7YFBP | Brief failed: the quotes are not on the pages it names. |
+| DD3L5HHF | The write-up failed the format check (source of a limit is missing). |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.

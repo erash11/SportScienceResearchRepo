@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-EVB8Q6ZN-v4041",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2308",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-EVB8Q6ZN-v4041",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T00:25:56.936376Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/ssc.0000000000000872",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "EVB8Q6ZN",
+      "itemVersion": 4041,
+      "attachmentKey": "D2IL748A",
+      "pageCount": 15,
+      "title": "Using Python to Analyze Isometric Force-Time Curves",
+      "doi": "10.1519/SSC.0000000000000872",
+      "year": 2024
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/smith-2024-using-python-to-analyze-isometric-force-time-curves.md",
+      "paperBriefSha256": "3dee7557d325d03e1c450e5cc5da6aa4ba86aec419042366009f29c3172cbff7",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        2,
+        4,
+        5,
+        8,
+        11
+      ]
+    },
+    "paper": {
+      "year": 2024,
+      "citation": "Smith JC, Nagatani T, Guppy SN, Haff GG. Using Python to Analyze Isometric Force-Time Curves. Strength & Conditioning Journal. 2024.",
+      "doi": "10.1519/ssc.0000000000000872",
+      "abstract": "This tutorial describes how to use a Python script to select IMTP force-time curve trials, identify force onset, and calculate peak force, epoch forces, RFD, impulse and asymmetry. It presents the script as a free alternative to costly commercial software and Excel templates. The paper does not test the script's accuracy against other methods.",
+      "tldr": "Python can provide a free, customizable way to analyze IMTP force-time curves. Check onset detection and trial selection against your own manual analysis before relying on the outputs.",
+      "methods": "A tutorial walkthrough of a Python script for IMTP analysis, with steps for trial selection, weight and countermovement checks, onset identification, metric calculation, and PDF report generation. No validation or sample data analysis is reported.",
+      "findings": "The script calculates peak force, forces at 50 to 250 ms, RFD, impulse, a 20 ms moving-window peak RFD and an asymmetry index, and flags a countermovement at 50 N below body weight. The authors also recommend screening trials before analysis, including a check that a trial is within 250 N of the last trial. The paper reports no accuracy or reliability testing of the script.",
+      "limitations": "The paper does not validate the script against commercial software or manual onset detection. The example uses one setup and reports no sample size. The authors note unresolved questions about RFD reliability and impulse use.",
+      "practicalImplications": "Practitioners with basic Python skills could batch-process IMTP trials at no software cost. Outputs should be checked against manual onset detection before use in decisions.",
+      "athleteDev": "The script could help strength and conditioning staff track force-time metrics such as peak force and epoch forces over repeated testing sessions. Its outputs have not been validated in this paper, so they should be checked before informing training changes.",
+      "rtp": "This paper cannot inform return-to-sport decisions. It contains no injured athlete data and no validation of the script's asymmetry or force outputs for clinical use."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

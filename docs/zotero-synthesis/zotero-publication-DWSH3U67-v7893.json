@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-DWSH3U67-v7893",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2299",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-DWSH3U67-v7893",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T00:25:56.803701Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1371/journal.pone.0323133",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "DWSH3U67",
+      "itemVersion": 7893,
+      "attachmentKey": "6GSNMZXP",
+      "pageCount": 14,
+      "title": "Adaptive reference ranges: From A to Z",
+      "doi": "10.1371/journal.pone.0323133",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/roshan-2025-adaptive-reference-ranges-from-a-to-z.md",
+      "paperBriefSha256": "fb0fa2e8bff8779d81e03ac1d234545821977f5ec27d2423a02ece36ec5d32f4",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Roshan D, Das K, Daniels D, Pedlar CR, Catterson P, Newell J. Adaptive reference ranges: From A to Z. PLOS One. 2025;20(5):e0323133.",
+      "doi": "10.1371/journal.pone.0323133",
+      "abstract": "The paper compares a Z-score method (t-distribution) with a linear mixed-effects model for adaptive reference ranges. It uses a simulation study and a real-data application with hsCRP from four English Premier League players.",
+      "tldr": "In simulation, both methods had a median false positive rate of 0.051 against the 0.05 target. The LMM's early-measurement false positive rate was sometimes lower and sometimes higher than the Z-score's, depending on the scenario. In real data from four soccer players, the LMM had higher average sensitivity but lower specificity than the Z-score method.",
+      "methods": "Simulation across 36 scenarios with 100 subjects sampled per scenario (n = 3,600), plus hsCRP data from four first-team EPL players. Sensitivity and false positive rate were compared across significance levels.",
+      "findings": "Median false positive rates were 0.051 for both methods in simulation. In one player, the LMM flagged 6 of 8 abnormal values (sensitivity 0.75) versus 5 of 8 for the Z-score method (0.625), but it also produced more false positives.",
+      "limitations": "Only four players from one club were used, the real-data sensitivity example is a single player, the simulation did not assess sensitivity, and the LMM needs a healthy control population.",
+      "practicalImplications": "Staff should treat the sensitivity versus false-alarm trade-off as a decision about alert volume. Method choice should be checked against the staff's capacity to review flags.",
+      "athleteDev": "The paper suggests that individual hsCRP monitoring can be made more sensitive with an LMM, at the cost of more false alerts. Performance staff should weigh alert volume against workload, given the small real-data sample.",
+      "rtp": "This study cannot be used to clear an athlete or decide return to play. It contains no clinical outcome data and does not link the flags to return decisions."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Sports Medicine",
+        "Performance"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}
