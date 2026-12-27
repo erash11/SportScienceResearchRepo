@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-I3KISC47-v3967",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2412",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-I3KISC47-v3967",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:55:16.413275Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3390/sports5040087",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "I3KISC47",
+      "itemVersion": 3967,
+      "attachmentKey": "K95NX2R6",
+      "pageCount": 10,
+      "title": "Current Research and Statistical Practices in Sport Science and a Need for Change",
+      "doi": "10.3390/sports5040087",
+      "year": 2017
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bernards-2017-current-research-and-statistical-practices-in-sport-science-and-a-need-for-change.md",
+      "paperBriefSha256": "eeb57fb3335eedf1c55ab80892667edfdefb8ae2021fd5f314cc026352878989",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        2,
+        4,
+        6,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2017,
+      "citation": "Bernards J, Sato K, Haff G, Bazyler C. Current Research and Statistical Practices in Sport Science and a Need for Change. Sports. 2017;5(4):87.",
+      "doi": "10.3390/sports5040087",
+      "abstract": "A perspective article arguing that null hypothesis significance testing in sport science promotes biased interpretation and produces misleading conclusions, especially with small elite samples. The author proposes smallest worthwhile change, magnitude-based inference and Bayesian estimation as more informative alternatives. No new data are analysed.",
+      "tldr": "p-values alone can mislead, and small elite samples make this worse. Report effect sizes, confidence intervals and whether changes exceed the smallest worthwhile change.",
+      "methods": "Narrative discussion. The author uses published examples and a simulation result cited from Hopkins and Batterham (2016). No systematic search is described.",
+      "findings": "The article argues that the 0.05 threshold encourages dichotomous conclusions. It cites an inflated familywise error rate of 0.14 for a 2 x 3 ANOVA with exploratory testing. It describes the smallest worthwhile change calculation for team sports as 0.2 times the between-subject SD. It presents a Bayesian reanalysis of altitude training data with a probability of about 0.99 for a substantial effect, and cites simulation results favouring magnitude-based inference on error rates.",
+      "limitations": "This is an argument built on selected examples, with no systematic search and no new data. The Bayesian and simulation results are reported secondhand from other studies. The author lists three criticisms of magnitude-based inference and argues against each.",
+      "practicalImplications": "Report confidence intervals and effect sizes alongside p-values. Define what change would be worthwhile before interpreting results. Treat small-sample significance findings with caution, and check the number of comparisons behind a claimed effect.",
+      "athleteDev": "Performance staff can use the smallest worthwhile change and effect size framing to judge whether a training change is practically meaningful, rather than relying on statistical significance. The paper does not test any training intervention, so it cannot establish that a given program works.",
+      "rtp": "This paper cannot inform return to sport decisions. It contains no injury, rehabilitation or return to play data. The smallest real difference concept it describes would need test-retest data from the specific measure before any individual change is interpreted."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Narrative Review"
+    }
+  }
+}
