@@ -236,6 +236,19 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 77PGYIUM | Brief and final check failed: a quote is not on the page it names, and others are too short to check. |
 | 5FHSEMAR | The write-up says the abstract in the PDF could not be read. |
 
+## Batch 20 (published 2026-12-26, IDs 2438-2458)
+
+21 of 25 published, all from Tier 2 (77SMMNCF to XTNCAM7T). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 20, not published (4). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| PMCN8BGD | Brief failed: it does not state correctly where its limitations come from. |
+| DKSEUZEZ | Brief failed: a quote is not on the page it names. |
+| UTWB4G7T | Final check failed: a long quote does not match the paper. |
+| 7N3V5BGT | The tag says Systematic Review, but the paper does not call itself one. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.

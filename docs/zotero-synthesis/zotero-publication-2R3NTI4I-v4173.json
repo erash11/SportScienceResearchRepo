@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-2R3NTI4I-v4173",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2455",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-2R3NTI4I-v4173",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T02:32:23.255812Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1016/j.medengphy.2015.04.009",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "2R3NTI4I",
+      "itemVersion": 4173,
+      "attachmentKey": "K4SVM42A",
+      "pageCount": 6,
+      "title": "Design and testing of a high-speed treadmill to measure ground reaction forces at the limit of human gait",
+      "doi": "10.1016/j.medengphy.2015.04.009",
+      "year": 2015
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bundle-2015-design-and-testing-of-a-high-speed-treadmill-to-measure-ground-reaction-forces-at-the-limi.md",
+      "paperBriefSha256": "33b31f544ad022e9362d74b01358270424738ba51f9995e949108ac95ffe2ab3",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4
+      ]
+    },
+    "paper": {
+      "year": 2015,
+      "citation": "Bundle MW, Powell MO, Ryan LJ. Design and testing of a high-speed treadmill to measure ground reaction forces at the limit of human gait. Medical Engineering & Physics. 2015;37(9):892-897.",
+      "doi": "10.1016/j.medengphy.2015.04.009",
+      "abstract": "The authors designed a high-speed instrumented treadmill to measure multi-axis ground reaction forces during sprinting. Bench tests reported high natural frequency, low crosstalk, linear load response and accurate centre of pressure. In two sprinters at matched speeds up to about 10 m/s, stance force and contact time were similar to over-ground force plate values.",
+      "tldr": "This is a design and validation paper for a treadmill that records sprint ground reaction forces. Its bench accuracy is strong, but dynamic agreement rests on only two sprinters at speeds up to about 10 m/s.",
+      "methods": "Static tests used known loads and a 65-point grid with a stylus. Natural frequency came from impact responses. Dynamic comparison used two male sprinters on the treadmill and over-ground force plates at matched top speeds.",
+      "findings": "Natural frequency was 113 Hz in z, above the 75 Hz minimum. Load response was linear (regression coefficient above 0.999) with a mean difference of 0.94%. Centre of pressure error was 2.5 mm in x and 2.8 mm in y. In two sprinters, force and contact time were within 1 SD of force plate values.",
+      "limitations": "The dynamic comparison used only two subjects. Dynamic validation stopped near 10 m/s. The static tests used weights and a stylus rather than human loading.",
+      "practicalImplications": "The bench results meet the paper's stated force-plate measurement criteria, so the design is a candidate for sprint force work. Sprint agreement rests on two sprinters, so labs should check dynamic agreement for their own athletes and speeds before relying on it.",
+      "athleteDev": "The treadmill may let coaches and scientists measure sprint ground contact forces at near-top speeds. Its use for athlete profiling still needs validation in larger samples.",
+      "rtp": "This study cannot inform return to sport decisions. It does not test injured athletes or clinical outcomes."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Performance"
+      ],
+      "sports": [
+        "Track & Field"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}
