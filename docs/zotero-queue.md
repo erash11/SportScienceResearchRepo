@@ -126,6 +126,20 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | RPYIMFQF | Wrong PDF in Zotero: the file is a different paper, about soccer players. Attach the right PDF first. |
 | CMWGAFZM | Final check failed: a quote is not in the paper. |
 
+## Batch 12 (published 2026-12-26, IDs 2276-2295)
+
+20 of 25 published, all from Tier 1 (RGU8GPSV to Z4C7HQD5). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 12, not published (5). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| ZFF7FVB5 | Brief failed: a quote is not on the page it names. |
+| NUDN6FZP | The draft failed twice. |
+| E5KSEKT4 | Final check failed: a quote is not in the paper. |
+| UUC8E5WJ | Brief failed: a quote is not on the page it names. |
+| DD5I82TW | The write-up failed the format check (source of a limit is missing). |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
