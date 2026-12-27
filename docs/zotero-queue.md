@@ -260,6 +260,22 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | XK485GXZ | Brief failed: two quotes are not on the pages they name. |
 | KTRIU7BV | Brief failed: a quote is not on the page it names. |
 
+## Batch 22 (published 2026-12-27, IDs 2482-2499)
+
+18 of 25 published, all from Tier 2 (U896HHUA to AI9G7672). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 22, not published (7). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| 64Z89NKZ | Failed the final check; one correction could not be applied. |
+| REW34SRG | Failed the final check. |
+| WM27NKRE | Author name had a stray "3". Fixed in Zotero 2026-12-27; can be retried. |
+| UTK7TWGV | First author's names were swapped. Fixed in Zotero 2026-12-27; can be retried. |
+| 8QQ85ZE4 | Year was 2014, the issue is 2015. Fixed in Zotero 2026-12-27; can be retried. |
+| 7B68PPD6 | The write-up contradicts itself about sprint speed. |
+| G6K3MWZZ | The text says narrative review, the tag says Systematic Review. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
