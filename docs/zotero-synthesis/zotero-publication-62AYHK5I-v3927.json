@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-62AYHK5I-v3927",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2398",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-62AYHK5I-v3927",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:39:22.638447Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1080/08839514.2018.1505214",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "62AYHK5I",
+      "itemVersion": 3927,
+      "attachmentKey": "U6H8FLPZ",
+      "pageCount": 16,
+      "title": "Recurrent Neural Network to Forecast Sprint Performance",
+      "doi": "10.1080/08839514.2018.1505214",
+      "year": 2018
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/peterson-2018-recurrent-neural-network-to-forecast-sprint-performance.md",
+      "paperBriefSha256": "c5738fbf444ab0c4ec58fc9ad5b67473a1ee329a2353172527c968d952a01658",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        10,
+        11,
+        12,
+        14
+      ]
+    },
+    "paper": {
+      "year": 2018,
+      "citation": "Peterson K. Recurrent Neural Network to Forecast Sprint Performance. Applied Artificial Intelligence. 2018;32:1-15.",
+      "doi": "10.1080/08839514.2018.1505214",
+      "abstract": "A retrospective case study of one male NCAA Division I hurdler used HRV and DC potential from the two days before each race and the morning of the race to train recurrent neural networks. The Elman network forecast held-out race times with RMSE of 0.09 s (60 m) and 0.12 s (110 m), with lower error than a time-lagged regression. The model was built for one athlete and is not validated for other athletes.",
+      "tldr": "In one collegiate hurdler, an Elman RNN using pre-race HRV and DC potential forecast held-out race times more accurately than a regression model. This is a single-athlete case study, so it suggests a method rather than a practice standard.",
+      "methods": "Forty-five competitions from one athlete were split into 32 training, 7 validation and 6 held-out test sets. Transfer entropy with permutation tests selected 9 features from 24 candidates. Elman and Jordan RNNs were tuned on validation data and tested against a time-lagged ordered lasso regression.",
+      "findings": "On held-out data the Elman RNN had RMSE of 0.14 nu (0.09 s for 60 m, 0.12 s for 110 m) and MBE of 0.09 nu. The regression had RMSE of 0.38 nu and MBE of 0.28 nu, and the Jordan RNN had RMSE of 0.19 nu. Descriptive plots linked ln-RMSSD above about 4.4 and DC potential below 20 mV to slower fitted race times. The paper labels the 4.4 threshold as ms, but ln-RMSSD is on a log scale. No confidence intervals are reported.",
+      "limitations": "Single athlete, retrospective design and small test set (6 competitions). External load was not recorded. No direct statistical test between models is reported, although the author describes the Elman RNN's advantage over the Jordan RNN as significant. The conclusion prints a garbled error range for the Jordan RNN.",
+      "practicalImplications": "Staff could consider a per-athlete forecasting model as a supplementary pre-competition readiness check, but it needs prospective validation across athletes and seasons before it informs training decisions. The reported thresholds should be treated as hypotheses.",
+      "athleteDev": "The study can inform the idea of forecasting race-day performance from morning HRV and DC potential in one athlete. It cannot establish training prescriptions or show that adjusting training changes performance.",
+      "rtp": "This study cannot be used for return-to-sport decisions. It does not address injury, rehabilitation, or clearance, and it models race times in one collegiate athlete."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Track & Field"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes"
+      ],
+      "studyDesign": "Case Report / Case Series"
+    }
+  }
+}

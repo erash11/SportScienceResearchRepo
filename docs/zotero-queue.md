@@ -191,6 +191,20 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 2Q7QDHU4 | Brief failed: a quote is not on the page it names (also after one repair). |
 | BNRQ7QPD | The final check failed: one quote is not in the paper. |
 
+## Batch 17 (published 2026-12-26, IDs 2381-2400)
+
+20 of 25 published, all from Tier 2 (F8BWISBD to 4PPGNFWW). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 17, not published (5). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| 6UYLRWMK | Brief failed: many quotes are not on the pages it names. |
+| PCNPC875 | The final check failed: one quote is not in the paper. |
+| JW3WBNX6 | The final check failed: one quote is not in the paper. |
+| TSE6NDIE | Wrong year: the PDF says 2006, Zotero says 2018. The PDF also holds a second text by another author. |
+| 4PPGNFWW | Brief failed: a quote is not on the page it names. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
