@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-EYEVC7AX-v3797",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2364",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-EYEVC7AX-v3797",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:21:27.712205Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijspp.2019-0009",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "EYEVC7AX",
+      "itemVersion": 3797,
+      "attachmentKey": "QHACWFQV",
+      "pageCount": 5,
+      "title": "Use of Machine Learning to Model Volume Load Effects on Changes in Jump Performance",
+      "doi": "10.1123/ijspp.2019-0009",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/kipp-2020-use-of-machine-learning-to-model-volume-load-effects-on-changes-in-jump-performance.md",
+      "paperBriefSha256": "8894ae07f1436de70a705eeee7b16d0042b417ef1565cf028ed6b72c221fd696",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Kipp K, Krzyszkowski J, Kant-Hull D. Use of Machine Learning to Model Volume Load Effects on Changes in Jump Performance. International Journal of Sports Physiology and Performance. 2020;15(2):285-287.",
+      "doi": "10.1123/ijspp.2019-0009",
+      "abstract": "Twenty-one male division I track-and-field athletes had weekly squat and clean volume load tracked over a 15-week competitive season. An artificial neural network was trained to link weekly volume load to pre-to-post change in countermovement jump height. On the 4-athlete test set, the model fit well (r2 = .89, RMSE 0.84 cm). Connection-weight analysis ranked weeks 4, 7 and 15, which are deload or taper weeks, as the most influential predictors.",
+      "tldr": "A small neural-network model linked weekly lifting volume to jump changes in male track athletes over a season. Lower-volume deload or taper weeks carried high predictive importance, which may support planned deloads, though this is a single small cohort.",
+      "methods": "Single-cohort study of 21 male division I track athletes over 15 weeks. Weekly clean and back squat volume load was the input, and CMJ height change was the output. Data were split into training (13), validation (4) and test (4) sets. Relative importance was estimated with connection weights.",
+      "findings": "Test-set fit was r2 = .89 with RMSE 0.84 cm (95% CI 0.21 to 1.47). Weekly relative importance ranged from 1% to 17%. Weeks 4, 7 and 15 had 10% to 17% importance and are deload or taper weeks.",
+      "limitations": "Only 4 athletes were in the test set. Only one training cycle was studied, and only squat and clean volume was counted. The deload link is an interpretation, and the abstract's error range is the CI for one RMSE. The study has no comparator group.",
+      "practicalImplications": "Coaches may consider how planned low-load weeks fit into periodization. The study did not test whether these weeks improve jump gains, and the model cannot prescribe exact volumes or serve as a standalone decision tool.",
+      "athleteDev": "The model suggests that weekly load patterns, especially deload and taper weeks, were associated with jump changes in this group. It may help coaches think about how weekly load is structured, but it is not a validated tool for individual prescription.",
+      "rtp": "This study cannot inform return-to-sport decisions. The paper does not report injury or health status for the athletes, and it did not measure injury, rehabilitation or readiness to return."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Track & Field"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

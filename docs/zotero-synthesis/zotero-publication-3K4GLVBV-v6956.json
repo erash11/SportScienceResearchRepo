@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-3K4GLVBV-v6956",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2379",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-3K4GLVBV-v6956",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:21:27.952825Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1371/journal.pone.0219295",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "3K4GLVBV",
+      "itemVersion": 6956,
+      "attachmentKey": "DM5VQPYX",
+      "pageCount": 16,
+      "title": "Predicting fatigue using countermovement jump force-time signatures: PCA can distinguish neuromuscular versus metabolic fatigue",
+      "doi": "10.1371/journal.pone.0219295",
+      "year": 2019
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/wu-2019-predicting-fatigue-using-countermovement-jump-force-time-signatures-pca-can-distinguish-ne.md",
+      "paperBriefSha256": "431363f698c441996a674863593c5159e4297ece6615881c5c14e221cdd79201",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13
+      ]
+    },
+    "paper": {
+      "year": 2019,
+      "citation": "Wu PPY, Sterkenburg N, Everett K, Chapman DW, White N, Mengersen K. Predicting fatigue using countermovement jump force-time signatures: PCA can distinguish neuromuscular versus metabolic fatigue. PLOS ONE. 2019;14(7):e0219295.",
+      "doi": "10.1371/journal.pone.0219295",
+      "abstract": "Ten recreationally trained athletes completed low, moderate and high repeated-sprint sessions in a randomised cross-over design, with CMJ tests from pre-session to 48 h after. PCA and functional PCA of concentric CMJ data were used with linear mixed effects models to predict relative peak CMJ force at 6 h and 48 h. Practical models using data up to 0.5 h post-session gave cross-validated MSE of 0.013 (6 h) and 0.015 (48 h). The fPCA practical models fit significantly worse than the full-data fPCA baseline models, although the authors describe the MSE difference as small. The sample is small and the results are exploratory.",
+      "tldr": "In ten recreational athletes, CMJ data up to 0.5 h after a repeated-sprint session predicted relative peak CMJ force at 6 h and 48 h with small cross-validated errors. The study is small and exploratory, so the approach should be validated in a larger squad before use.",
+      "methods": "Randomised cross-over study of ten recreational athletes (5 male, 5 female). Each completed low (2 sets), moderate (4 sets) and high (6 sets) repeated-sprint sessions at least 96 h apart. Five CMJs were recorded at pre-, post-, 0.5, 1, 3, 6, 24 and 48 h. Analysis used PCA, fPCA, linear mixed effects models with athlete random intercepts, leave-one-out cross-validation and likelihood ratio tests.",
+      "findings": "Practical models using CMJ data up to 0.5 h post-session predicted relative peak force with MSE of 0.013 at 6 h and 0.015 at 48 h. Table 2 gives R2 of 0.640 (6 h) and 0.714 (48 h) for the fPCA practical models. Baseline models using all time points generally fit best, and fPCA and PCA gave similar predictive error. The fPCA vs PCA likelihood ratio test was significant only for the 6 h baseline models, not for the practical models.",
+      "limitations": "Ten participants is a small sample, and the authors say the number of variables is large relative to it. Sport and injury status are not reported. Only repeated sprints were used as the fatiguing stimulus, and intra-trial fatigue across five CMJs was noted. The abstract places the PC3 fatigue effect at 6 to 48 h, while the results describe stronger weighting at 6 to 24 h.",
+      "practicalImplications": "The 0.5 h post-session CMJ could be explored as an early indicator of expected relative peak force at 6 h and 48 h. Any use should be piloted and checked against local outcomes.",
+      "athleteDev": "Relative peak CMJ force after a repeated-sprint session may help frame recovery timing between sessions in recreational athletes. The study does not show that changing training based on these predictions improves performance.",
+      "rtp": "This study cannot inform return to sport decisions. It tested no clinical or return-to-play criterion, and the injury status of participants is not reported."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance",
+        "Recovery & Readiness"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Female Athletes",
+        "Adult / Recreational"
+      ],
+      "studyDesign": "Laboratory / Experimental Study"
+    }
+  }
+}
