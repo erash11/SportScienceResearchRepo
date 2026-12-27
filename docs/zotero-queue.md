@@ -276,6 +276,21 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | 7B68PPD6 | The write-up contradicts itself about sprint speed. |
 | G6K3MWZZ | The text says narrative review, the tag says Systematic Review. |
 
+## Batch 23 (published 2026-12-27, IDs 2500-2518)
+
+19 of 25 published, all from Tier 2 (HAA7A3CP to CGESDM6C). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 23, not published (6). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| HAA7A3CP | Brief failed: a limitation has no valid source label. |
+| BWH5GFUC | Final check failed: a long quote is not in the paper. |
+| XC76URJG | Brief failed: a quote is not on the page it names. |
+| KCAJ8D57 | Wrong study-type tag: the paper is a narrative review, the tag says systematic review. |
+| CGESDM6C | Wrong year: Zotero says 2012, the journal says 2010, Vol. 15. |
+| 5FD55GA7 | Year to check: Zotero says 2013 (online), volume 35 is the 2014 volume. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
