@@ -291,6 +291,20 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | CGESDM6C | Wrong year: Zotero says 2012, the journal says 2010, Vol. 15. |
 | 5FD55GA7 | Year to check: Zotero says 2013 (online), volume 35 is the 2014 volume. |
 
+## Batch 24 (published 2026-12-27, IDs 2519-2538)
+
+20 of 25 published, all from Tier 2 (YVKNAD6P to FCZT3JAP). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 24, not published (5). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| YEKAR8IH | The write-up gives the two times to exhaustion in a confusing order. |
+| V75XKTF8 | Wrong DOI: Zotero points to the erratum (10.1242/jeb.075051); the paper is 10.1242/jeb.064527, pages 1944-1956. |
+| P4I84ENR | Final check failed: a long quote is not in the paper. |
+| BI9AN5H3 | Wrong study-type tag: the paper is a brief review, the tag says systematic review. |
+| 2X4BXMZ5 | Wrong journal and DOI: the PDF is Journal of Sports Science and Medicine 2011;10:665-670, Zotero points to a conference abstract. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
