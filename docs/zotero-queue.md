@@ -305,6 +305,19 @@ Not in this list, because Zotero needs a repair first: 244 papers with missing d
 | BI9AN5H3 | Wrong study-type tag: the paper is a brief review, the tag says systematic review. |
 | 2X4BXMZ5 | Wrong journal and DOI: the PDF is Journal of Sports Science and Medicine 2011;10:665-670, Zotero points to a conference abstract. |
 
+## Batch 25 (published 2026-12-27, IDs 2539-2559)
+
+21 of 25 published, all from Tier 2 (SJYSX939 to NPAKICV4). They stay in the tables below; the DOI check skips them.
+
+### Tried in batch 25, not published (4). Skip these keys in every later batch
+
+| Key | Why |
+|---|---|
+| FPGFQLVX | Brief failed: a quote is not on the page it names. |
+| DAAI6W26 | Brief failed: a quote is not on the page it names. |
+| BDRUF7SA | Wrong Zotero record: its DOI and title are a conference abstract (page S68). The PDF is the full paper, 25(9):2580-2590, DOI 10.1519/jsc.0b013e3181fee650. |
+| NW99SGEU | The PDF is an uncorrected proof, and the write-up lists number errors that the final paper may have fixed. |
+
 ## Take first: faith, identity and virtue in athletes (6)
 
 Eric said yes in chat, 2026-12-26. Same checks as every other paper.
