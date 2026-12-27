@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-TEZEHAZC-v4344",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2338",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-TEZEHAZC-v4344",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:04:41.273596Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.2519/jospt.2021.10697",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "TEZEHAZC",
+      "itemVersion": 4344,
+      "attachmentKey": "DNMLGJMI",
+      "pageCount": 11,
+      "title": "Clinical Prediction Models in Sports Medicine: A Guide for Clinicians and Researchers",
+      "doi": "10.2519/jospt.2021.10697",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bullock-2021-clinical-prediction-models-in-sports-medicine-a-guide-for-clinicians-and-researchers.md",
+      "paperBriefSha256": "f30c34b14beae57f19be93394a9a6b92cdcfbf240d28da487ce8b36950669a09",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        6
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Bullock GS, Hughes T, Sergeant JC, Callaghan MJ, Riley RD, Collins GS. Clinical Prediction Models in Sports Medicine: A Guide for Clinicians and Researchers. Journal of Orthopaedic & Sports Physical Therapy. 2021;51(10):517-525.",
+      "doi": "10.2519/jospt.2021.10697",
+      "abstract": "This clinical commentary explains how to develop, validate, and interpret clinical prediction models in sports medicine. It uses a case study of an injury risk model built from periodic health evaluation data for male professional soccer players.",
+      "tldr": "Clinical prediction models estimate an individual's risk of an outcome from several predictors. In the case study, the model was perfectly calibrated in its development data but discriminated only modestly, and it performed poorly after internal validation, so the authors advise against clinical use.",
+      "methods": "The article is a clinical commentary that describes model development and validation steps and walks through a case study. The case used multiple imputation, multivariable logistic regression, backward elimination, and bootstrap internal validation.",
+      "findings": "In the case, calibration in the development data was perfect (slope 1) but discrimination was modest (c statistic 0.641). After internal validation, the optimism-corrected calibration slope was 0.718 (95% CI: 0.275, 1.161) and the c statistic was 0.589 (95% CI: 0.528, 0.651).",
+      "limitations": "The case is a single illustration from one club's data and was not externally validated. The paper does not report a systematic search of the literature.",
+      "practicalImplications": "Clinicians should ask whether a risk tool has undergone optimism-corrected internal validation and external validation before using it. Researchers should report full model equations and follow TRIPOD reporting guidance.",
+      "athleteDev": "Performance staff can use the recommendations in Table 1 to check whether a model predicting injury or athletic performance was internally validated with optimism correction and externally validated before relying on it. The paper's case model failed internal validation and should not be clinically implemented, so it should not be used to guide athlete decisions.",
+      "rtp": "The study does not provide a validated return to sport prediction tool. Its case model predicted muscle injury risk and was not validated for return to play decisions, so it cannot be used to clear an athlete for return to sport."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Sports Medicine"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Narrative Review"
+    }
+  }
+}

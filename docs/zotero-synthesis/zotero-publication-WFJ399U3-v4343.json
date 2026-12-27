@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-WFJ399U3-v4343",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2347",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-WFJ399U3-v4343",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:04:41.382970Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1136/bjsports-2021-104329",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "WFJ399U3",
+      "itemVersion": 4343,
+      "attachmentKey": "6VIRHX6Y",
+      "pageCount": 4,
+      "title": "Methods matter: clinical prediction models will benefit sports medicine practice, but only if they are properly developed and validated",
+      "doi": "10.1136/bjsports-2021-104329",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bullock-2021-methods-matter-clinical-prediction-models-will-benefit-sports-medicine-practice-but-only-i.md",
+      "paperBriefSha256": "0aa1bf5cdc50a9a24751d7b76b56ada4139d9544fba6412c1eaa73c92ced89f4",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Bullock GS, Hughes T, Sergeant JC, Callaghan MJ, Riley R, Collins G. Methods matter: clinical prediction models will benefit sports medicine practice, but only if they are properly developed and validated. British Journal of Sports Medicine. 2021;55(23):1319-1321.",
+      "doi": "10.1136/bjsports-2021-104329",
+      "abstract": "This editorial describes recommended steps for developing and validating clinical prediction models in sports medicine. It covers outcome definition, sample size, handling of missing data and continuous predictors, predictor selection, calibration and discrimination, internal and external validation, and reporting under the TRIPOD statement. A brief example shows a poorly performing injury model.",
+      "tldr": "Prediction models are useful only when developed and validated with rigorous methods and reported transparently. Practitioners should check calibration, discrimination and external validation before using a model.",
+      "methods": "Editorial describing recommended methods for clinical prediction model development and validation, with reference to the TRIPOD statement and one brief example. No systematic search is described.",
+      "findings": "The editorial recommends calibration and discrimination assessment, internal validation by bootstrapping or cross-validation, avoidance of randomly splitting data for development and internal validation (because it raises overfitting risk in smaller datasets and does not sufficiently test performance in larger ones), avoidance of categorising continuous predictors, and avoidance of discarding incomplete cases. The worked example reports a calibration slope of 0.718 (95% CI 0.275 to 1.161) and a c-statistic of 0.589 (95% CI 0.528 to 0.651).",
+      "limitations": "The paper is an editorial with general recommendations and one example. It does not report a systematic search or new validation data for sports populations.",
+      "practicalImplications": "Practitioners should judge a prediction model by its calibration, discrimination and external validation rather than by its presence in the literature. Models with poor performance should not be used for decisions.",
+      "athleteDev": "This paper does not provide training or performance guidance. It notes that predicted outcomes can include continuous measures such as athlete performance metrics, so staff can apply the same checks of calibration and validation to performance prediction models before use.",
+      "rtp": "This paper cannot be used to decide return to play or return to sport for an individual athlete. It describes how prediction models should be developed and validated, and it does not validate any specific return-to-play model."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Narrative Review"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-6QGGQZG4-v4409",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2344",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-6QGGQZG4-v4409",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:04:41.345119Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1016/j.gaitpost.2020.10.026",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "6QGGQZG4",
+      "itemVersion": 4409,
+      "attachmentKey": "7FCA22KH",
+      "pageCount": 9,
+      "title": "Lower body kinematics estimation from wearable sensors for walking and running: A deep learning approach",
+      "doi": "10.1016/j.gaitpost.2020.10.026",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/hernandez-2021-lower-body-kinematics-estimation-from-wearable-sensors-for-walking-and-running-a-deep-lear.md",
+      "paperBriefSha256": "883b82ea3a6ba1631d21ac7e9f18bfe12239c2900b288808a459dcda15b11444",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        6,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Hernandez V, Dadkhah D, Babakeshizadeh V, Kulić D. Lower body kinematics estimation from wearable sensors for walking and running: A deep learning approach. Gait & Posture. 2021;83:185-193.",
+      "doi": "10.1016/j.gaitpost.2020.10.026",
+      "abstract": "Twenty-seven healthy men walked and ran on a treadmill while wearing five-IMU running leggings and a marker-based motion capture system. A deep convolutional LSTM model predicted 15 lower-body joint angles without calibration. Across DOFs, mean absolute error averaged 3.6 (2.1) degrees, with most DOFs showing very strong correlation with motion capture.",
+      "tldr": "IMU leggings with a deep learning model estimated most lower-body joint angles in healthy men during treadmill walking and running, with average error of about 3.6 degrees. Hip right rotation and lumbar extension had the lowest correlations, and the results have not been tested outside the lab or in women.",
+      "methods": "Twenty-seven healthy men did treadmill walking at 4 and 6 km/h and running at 8 to 14 km/h; five could not perform the 14 km/h condition and three others did it for about 1 minute. A DeepConvLSTM model was trained on IMU data and validated with nested user-independent 5-fold cross-validation against OpenSim inverse kinematics from motion capture.",
+      "findings": "MAE ranged from 2.2 to 5.1 degrees across DOFs. Correlation was very strong for most DOFs, with hip right rotation and lumbar extension moderate. Right peak knee flexion correlated at 0.85 on average, and only lumbar rotation showed a significant speed effect on MAE.",
+      "limitations": "Participants were all healthy men, tested only on a treadmill, and the IMUs were not attached directly to the skin. The authors call for test-retest work and for validation in females and outside the laboratory.",
+      "practicalImplications": "The approach has only been validated in healthy men on a treadmill. Hip right rotation and lumbar extension estimates should be interpreted cautiously. Use with women, injured athletes or field settings needs separate validation, and the authors call for test-retest work before relying on repeated IMU placement.",
+      "athleteDev": "Performance staff could consider this approach for tracking joint-angle patterns across treadmill speeds in healthy men, but only for DOFs with strong or very strong correlation. Lumbar extension and right hip rotation estimates are less reliable. The study does not test whether the output predicts performance, and it has not been tested outside the laboratory.",
+      "rtp": "This study cannot be used for return to sport decisions. It included no injured participants, did not test any return-to-sport criteria, and was limited to healthy men on a treadmill."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

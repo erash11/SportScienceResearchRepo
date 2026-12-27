@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-MJCMEKYN-v4039",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2342",
+    "reviewedBy": "Reviewed",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-MJCMEKYN-v4039",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-27T01:04:41.317898Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1016/j.jbiomech.2021.110688",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "MJCMEKYN",
+      "itemVersion": 4039,
+      "attachmentKey": "NDJIL4M4",
+      "pageCount": 12,
+      "title": "Experimental recommendations for estimating lower extremity loading based on joint and activity",
+      "doi": "10.1016/j.jbiomech.2021.110688",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/hullfish-2021-experimental-recommendations-for-estimating-lower-extremity-loading-based-on-joint-and-act.md",
+      "paperBriefSha256": "34535db022462ec4c10a0b19600057c05d0833b5e81eb7cfae81cc9b6b8a6832",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Hullfish TJ, Drazan JF, Baxter JR. Experimental recommendations for estimating lower extremity loading based on joint and activity. Journal of Biomechanics. 2021;127:110688.",
+      "doi": "10.1016/j.jbiomech.2021.110688",
+      "abstract": "The authors recorded marker-based motion capture and force plate data from 8 healthy adults performing daily and clinically relevant activities. They then scaled segment mass and shear ground reaction force from 0 to 200% and recalculated inverse dynamics, comparing peak hip, knee and ankle sagittal moments with the 100% ground truth. The ankle was least sensitive to errors, the knee was sensitive to shear force but not mass, and the hip was sensitive to both.",
+      "tldr": "In this simulation study of 8 healthy adults, the ankle was the most tolerant joint to mass and shear force errors, and the knee tolerated mass errors but not shear force errors. Hip analyses should keep full 6 degree of freedom force plates.",
+      "methods": "Eight healthy adults (6 male, 2 female) performed single leg heel raises, hops, drop jumps, squats, lunges, walking and running. Marker-based motion capture and 6 degree of freedom force plates provided the ground truth. Segment mass and shear force were scaled in 5% steps from 0 to 200% (1,681 combinations per trial), and percent error in peak sagittal moments was calculated.",
+      "findings": "The ankle was least sensitive (average 10% error). The hip was most sensitive (average 77% error). The knee averaged 56% error but was more affected by shear force than mass. Only 5 of 21 hip conditions stayed within 10% of ground truth. Walking and lunging produced the largest ankle errors.",
+      "limitations": "The sample was small (8 adults) and was not tested in athletes or injured people. The models assumed accurate segment masses. Only sagittal plane loads and foot-on-ground phases were analysed. No real low-cost system was tested, so the results come from simulated errors.",
+      "practicalImplications": "Pose estimation paired with 6 degree of freedom force plates may suit ankle questions in all activities tested, and knee questions in most (6 of 7), because knee loads depend on shear force accuracy but not on segment mass. Vertical-only force plates are supported mainly for heel raises and vertical hopping, not for knee analyses in general or for walking and lunging. Hip analyses and shear-heavy activities need 6 degree of freedom force plates. The thresholds should be checked before they guide a specific protocol.",
+      "athleteDev": "The study may help performance researchers decide when a cheaper setup is adequate for ankle loading, and for knee loading when shear force is measured accurately. It did not test athletes, and it did not link loading to performance outcomes, so it cannot set training loads.",
+      "rtp": "This study cannot be used to judge return to sport readiness or to set loading targets after injury. It tested healthy adults without lower extremity injury history and did not measure rehabilitation outcomes."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Rehabilitation"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}
